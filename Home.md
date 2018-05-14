@@ -8,3 +8,6 @@ Chrome でしか動作しません。
 
 - りんご
 - バナナ
+
+### 診断結果
+[こちら]（https://github.com/maseiyou/assessment/wiki/Results
